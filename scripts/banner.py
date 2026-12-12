@@ -38,16 +38,16 @@ FUENTE = "ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,monospace"
 PERFIL_YML = [
     (0, "perfil", ""),
     (1, "nombre", "Santiago Caicedo"),
-    (1, "rol", "DevOps · Full Stack · Ciberseguridad"),
+    (1, "rol", "Desarrollador · DevSecOps · Pentesting"),
     (1, "origen", "Colombia"),
     (1, "estudio", "Ing. de Sistemas · Unicauca"),
-    (1, "enfoque", "CI/CD · Arquitectura · Linux"),
+    (1, "enfoque", "Pentesting · Bug bounty · CI/CD seguro"),
     (0, "stack", ""),
     (1, "lenguajes", "TypeScript · Go · Kotlin · Java · Python"),
     (1, "frontend", "React · Next.js · Tailwind"),
     (1, "backend", "Go (chi) · Spring Boot · NestJS · .NET"),
     (1, "devops", "Docker · Terraform · GitHub Actions"),
-    (1, "seguridad", "Nmap · Wireshark · Burp Suite"),
+    (1, "seguridad", "Burp Suite · Nmap · Semgrep · Trivy · ZAP"),
     (1, "sistemas", "Arch Linux · Kali Linux"),
     (0, "contacto", ""),
     (1, "github", "santyxswc"),
@@ -175,7 +175,7 @@ def renderizar(tema: str, retrato: np.ndarray, logos: list[np.ndarray], rng: np.
     p = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
         'role="img" aria-labelledby="titulo desc">',
-        '<title id="titulo">Santiago Caicedo · DevOps · Full Stack · Ciberseguridad</title>',
+        '<title id="titulo">Santiago Caicedo · Desarrollador · DevSecOps · Pentesting</title>',
         '<desc id="desc">Retrato hecho de puntos que se transforma en los logos de Linux y Arch Linux, '
         'junto a un editor con el archivo perfil.yml.</desc>',
         "<defs>",

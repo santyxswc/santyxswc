@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=620&lines=Santiago+Caicedo+%E2%80%94+DevOps+Engineer;Full+Stack+%C2%B7+Ciberseguridad+%C2%B7+Linux;Arquitectura+de+software;Siempre+aprendiendo+algo+nuevo" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=620&lines=Santiago+Caicedo+%E2%80%94+Desarrollador+y+DevSecOps;Pentesting+%C2%B7+Bug+bounty+%C2%B7+Linux;Pipelines+seguros%3A+SAST%2C+SCA%2C+DAST+y+SBOM;Siempre+aprendiendo+algo+nuevo" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -26,7 +26,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/whoami-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="assets/whoami-light.svg"/>
-    <img src="assets/whoami-dark.svg" width="100%" alt="Santiago Caicedo — DevOps, Full Stack y Ciberseguridad desde Colombia. Lenguajes más usados: TypeScript, Go, Kotlin, Java, Python y JavaScript"/>
+    <img src="assets/whoami-dark.svg" width="100%" alt="Santiago Caicedo — Desarrollador y DevSecOps, pentesting y bug bounty desde Colombia. Lenguajes más usados: TypeScript, Go, Kotlin, Java, Python y JavaScript"/>
   </picture>
 </p>
 
@@ -36,7 +36,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/sobre-mi-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="assets/sobre-mi-light.svg"/>
-    <img src="assets/sobre-mi-dark.svg" width="100%" alt="Estudiante de Ingeniería de Sistemas en la Universidad del Cauca. Arquitectura de software, apps de escritorio y web, Linux a diario y proyectos con pruebas y CI"/>
+    <img src="assets/sobre-mi-dark.svg" width="100%" alt="Estudiante de Ingeniería de Sistemas en la Universidad del Cauca. Arquitectura de software, apps de escritorio y web, Linux a diario, pipelines de seguridad (SAST, SCA, DAST y SBOM), pentesting, bug bounty y proyectos con pruebas y CI"/>
   </picture>
 </p>
 
@@ -62,6 +62,20 @@
         <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase"/>
         <img src="https://img.shields.io/badge/Tauri_2-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri"/>
         <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest"/>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" valign="top">
+        <code>├─ 🛡️ </code><a href="https://github.com/santyxswc/secure-pipeline-template"><code>secure-pipeline-template/</code></a><br/><br/>
+        Plantilla de <b>pipeline DevSecOps</b> para GitHub Actions: secretos en todo el historial, SAST, análisis de dependencias,
+        escaneo de contenedores, <b>SBOM</b> y <b>DAST contra el contrato OpenAPI</b>. Acciones fijadas por SHA, imágenes por digest
+        y permisos mínimos. Sale del pipeline que uso en mis proyectos privados, sin su código.<br/><br/>
+        <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+        <img src="https://img.shields.io/badge/Semgrep-1B2A3A?style=flat-square&logo=semgrep&logoColor=white" alt="Semgrep"/>
+        <img src="https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aqua&logoColor=white" alt="Trivy"/>
+        <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=owasp&logoColor=white" alt="OWASP ZAP"/>
+        <img src="https://img.shields.io/badge/Dependency--Check-000000?style=flat-square&logo=owasp&logoColor=white" alt="OWASP Dependency-Check"/>
+        <img src="https://img.shields.io/badge/CycloneDX_SBOM-555?style=flat-square" alt="CycloneDX SBOM"/>
       </td>
     </tr>
     <tr>
@@ -148,13 +162,13 @@
       </td>
     </tr>
     <tr>
-      <td valign="top"><code>├─ ☁ devops:</code><br/><br/>
+      <td valign="top"><code>├─ ☁ devsecops:</code><br/><br/>
         <img src="https://skillicons.dev/icons?i=docker,terraform,githubactions,vercel,git&theme=dark" alt="Docker, Terraform, GitHub Actions, Vercel y Git"/><br/>
-        <sub><code>Docker · Terraform · GitHub Actions · Vercel · Git · Vitest</code></sub>
+        <sub><code>Docker · Terraform · GitHub Actions · Semgrep · Trivy · OWASP ZAP · gitleaks</code></sub>
       </td>
-      <td valign="top"><code>╰─ ⌁ seguridad_sistemas:</code><br/><br/>
+      <td valign="top"><code>╰─ ⌁ ofensiva_sistemas:</code><br/><br/>
         <img src="https://skillicons.dev/icons?i=linux,arch,kali&theme=dark" alt="Linux, Arch Linux y Kali Linux"/><br/>
-        <sub><code>Arch · Kali · Nmap · Wireshark · Burp Suite</code></sub>
+        <sub><code>Burp Suite · Nmap · Wireshark · Kali · Arch · bug bounty</code></sub>
       </td>
     </tr>
   </tbody>

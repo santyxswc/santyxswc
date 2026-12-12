@@ -10,9 +10,9 @@ from __future__ import annotations
 from terminal import FUENTE, TEMAS, barras, guardar, panel, texto, ventana
 
 VENTAJAS = [
-    ("devops/", "Docker · Terraform · GitHub Actions · CI/CD"),
-    ("fullstack/", "React · Next.js · Go · Spring Boot · NestJS"),
-    ("ciberseguridad/", "Nmap · Wireshark · Burp Suite · Kali"),
+    ("devsecops/", "Semgrep · Trivy · ZAP · SBOM · CI/CD"),
+    ("ofensiva/", "pentesting · bug bounty · Burp Suite"),
+    ("desarrollo/", "React · Next.js · Go · Spring Boot · NestJS"),
 ]
 
 # Porcentaje de líneas escritas por lenguaje en mis repos públicos y privados
@@ -32,13 +32,14 @@ SOBRE_MI = [
     ("escritorio", ".NET + Avalonia · Electron · Tauri"),
     ("web", "Next.js · React · NestJS · Spring Boot · Go"),
     ("linux", "Arch y Kali a diario, desde la terminal"),
+    ("seguridad", "pipelines con SAST, SCA, DAST y SBOM · pentesting y bug bounty"),
     ("calidad", "que compile, tenga pruebas y corra en CI"),
 ]
 
 
 def whoami(tema: str) -> str:
     t = TEMAS[tema]
-    p = ventana(t, 960, 400, "Santiago Caicedo — DevOps · Full Stack · Ciberseguridad",
+    p = ventana(t, 960, 400, "Santiago Caicedo — Desarrollador · DevSecOps · Pentesting · Bug bounty",
                 "Tarjeta de terminal con mi contexto, mis principales áreas y los lenguajes que más uso.",
                 "santyxswc  ·  profile shell  ·  online")
     p += [
@@ -47,7 +48,7 @@ def whoami(tema: str) -> str:
         f'<text x="48" y="143" font-family="{FUENTE}" font-size="17">'
         f'<tspan fill="{t["texto"]}">santiago_caicedo</tspan>'
         f'<tspan fill="{t["tenue"]}"> — </tspan>'
-        f'<tspan fill="{t["rol"]}">DevOps · Full Stack · Ciberseguridad</tspan></text>',
+        f'<tspan fill="{t["rol"]}">DevSecOps · Pentesting · Bug bounty</tspan></text>',
         f'<path d="M48 162H636" stroke="{t["linea"]}"/>',
         texto(48, 191, "context:", t["tenue"], 16),
         texto(150, 191, "Colombia", t["clave"], 16),
