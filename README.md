@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=620&lines=Santiago+Caicedo+%E2%80%94+Desarrollador+y+DevSecOps;Pentesting+%C2%B7+Bug+bounty+%C2%B7+Linux;Pipelines+seguros%3A+SAST%2C+SCA%2C+DAST+y+SBOM;Siempre+aprendiendo+algo+nuevo" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=620&lines=Santiago+Caicedo+%E2%80%94+Ciberseguridad+y+DevSecOps;SAST+%C2%B7+eBPF+%C2%B7+Fuzzing+%C2%B7+Emulaci%C3%B3n+x86-64;Pentesting+%C2%B7+Bug+bounty+%C2%B7+Linux;Pipelines+seguros%3A+SAST%2C+SCA%2C+DAST+y+SBOM;Siempre+aprendiendo+algo+nuevo" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -51,17 +51,56 @@
   <tbody>
     <tr>
       <td colspan="2" valign="top">
-        <code>├─ 🎬 </code><a href="https://github.com/santyxswc/streaming-Sntx"><code>streaming-Sntx/</code></a> · <a href="https://streaming-sntx.vercel.app">ver en vivo ↗</a><br/><br/>
-        Catálogo de <b>más de 100.000 películas y series</b> para descubrir títulos por sus tráilers oficiales,
-        con <b>búsqueda en lenguaje natural asistida por IA</b>, listas personales y chat por título.
-        Tiene app web y cliente de escritorio que consumen la misma API.<br/><br/>
-        <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-        <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-        <img src="https://img.shields.io/badge/Tailwind_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind"/>
-        <img src="https://img.shields.io/badge/PostgreSQL_(Neon)-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-        <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase"/>
-        <img src="https://img.shields.io/badge/Tauri_2-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri"/>
-        <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest"/>
+        <code>├─ 🧩 </code><a href="https://github.com/santyxswc/tailjump"><code>tailjump/</code></a> · <a href="https://github.com/santyxswc/tailjump/blob/main/docs/writeup/finding-the-oep-of-upx.es.md">artículo técnico ↗</a><br/><br/>
+        <b>Emulador de x86-64 y desempaquetador genérico de ELF</b>: el binario empaquetado se desempaqueta solo dentro del emulador,
+        sin correr en la máquina real. Recuperó los <b>576 programas de prueba empaquetados con UPX</b> de su repositorio, muchos con cabeceras
+        o stubs modificados (<code>upx -d</code> recuperó 339); no se ha medido con malware real. Compilación reproducible, SBOM y procedencia firmada.<br/><br/>
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
+        <img src="https://img.shields.io/badge/x86--64_·_ELF-555?style=flat-square" alt="x86-64 y ELF"/>
+        <img src="https://img.shields.io/badge/Landlock_·_seccomp-555?style=flat-square" alt="Landlock y seccomp"/>
+        <a href="https://github.com/santyxswc/tailjump/releases/latest"><img src="https://img.shields.io/github/v/release/santyxswc/tailjump?style=flat-square&label=versi%C3%B3n" alt="Última versión de tailjump"/></a>
+        <a href="https://crates.io/crates/tailjump-cli"><img src="https://img.shields.io/crates/v/tailjump-cli?style=flat-square" alt="tailjump-cli en crates.io"/></a>
+        <a href="https://www.bestpractices.dev/projects/18891"><img src="https://www.bestpractices.dev/projects/18891/badge" alt="OpenSSF Best Practices"/></a>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" valign="top">
+        <code>├─ 🔎 </code><a href="https://github.com/santyxswc/sink-php"><code>sink-php/</code></a> · <a href="https://github.com/santyxswc/sink-php/blob/main/docs/writeup.es.md">artículo técnico ↗</a><br/><br/>
+        <b>Análisis estático (SAST) para PHP y Laravel</b>: sigue los datos no confiables entre funciones, métodos y archivos hasta el punto peligroso,
+        y reporta siete tipos de falla con su traza completa. En DVWA, la aplicación con la que se afinó, tiene <b>84,9 % de precisión y 95,4 % de recall</b>;
+        en proyectos grandes la precisión aún es baja, y está documentado. Se integra a CI con SARIF y una GitHub Action.<br/><br/>
+        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel"/>
+        <img src="https://img.shields.io/badge/SARIF-555?style=flat-square" alt="SARIF"/>
+        <a href="https://github.com/santyxswc/sink-php/releases/latest"><img src="https://img.shields.io/github/v/release/santyxswc/sink-php?style=flat-square&label=versi%C3%B3n" alt="Última versión de sink-php"/></a>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" valign="top">
+        <code>├─ 🐝 </code><a href="https://github.com/santyxswc/shellwatch"><code>shellwatch/</code></a> · <a href="https://github.com/santyxswc/shellwatch/blob/main/docs/comparison.md">comparación con Falco, Tracee y Tetragon ↗</a><br/><br/>
+        <b>Sensor de seguridad con eBPF para Linux</b>: detecta reverse shells y escaladas de privilegios comprobando el estado del kernel,
+        no secuencias de llamadas al sistema. Alerta en <b>53 de las 58 formas de obtener una shell por red</b> de su propio corpus, y documenta las que se le escapan.
+        Se prueba en seis series de kernel, de la 5.15 a la 7.3. En etapa inicial: aún no es para proteger máquinas en producción.<br/><br/>
+        <img src="https://img.shields.io/badge/eBPF-FFCC00?style=flat-square&logo=ebpf&logoColor=black" alt="eBPF"/>
+        <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"/>
+        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
+        <img src="https://img.shields.io/badge/MITRE_ATT%26CK-555?style=flat-square" alt="MITRE ATT&amp;CK"/>
+        <a href="https://github.com/santyxswc/shellwatch/releases/latest"><img src="https://img.shields.io/github/v/release/santyxswc/shellwatch?style=flat-square&label=versi%C3%B3n" alt="Última versión de shellwatch"/></a>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" valign="top">
+        <code>├─ 💥 </code><a href="https://github.com/santyxswc/splicefuzz"><code>splicefuzz/</code></a> · <a href="https://github.com/santyxswc/splicefuzz/blob/main/docs/performance.md">mediciones ↗</a><br/><br/>
+        <b>Fuzzer guiado por cobertura para C y C++</b> en Linux, con el motor escrito desde cero en Rust. Puede repetir una campaña desde su semilla,
+        agrupa los fallos que probablemente son el mismo error y escribe informes en Markdown, JSON y SARIF. Publica cuánto le falta frente a AFL++.
+        <b>En desarrollo</b>, antes de la 1.0. Compilación reproducible, SBOM y procedencia firmada.<br/><br/>
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
+        <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"/>
+        <img src="https://img.shields.io/badge/clang-262D3A?style=flat-square&logo=llvm&logoColor=white" alt="clang"/>
+        <img src="https://img.shields.io/badge/AddressSanitizer-555?style=flat-square" alt="AddressSanitizer"/>
+        <a href="https://github.com/santyxswc/splicefuzz/releases/latest"><img src="https://img.shields.io/github/v/release/santyxswc/splicefuzz?style=flat-square&label=versi%C3%B3n" alt="Última versión de splicefuzz"/></a>
+        <a href="https://www.bestpractices.dev/projects/18888"><img src="https://www.bestpractices.dev/projects/18888/badge" alt="OpenSSF Best Practices"/></a>
       </td>
     </tr>
     <tr>
@@ -76,6 +115,21 @@
         <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=owasp&logoColor=white" alt="OWASP ZAP"/>
         <img src="https://img.shields.io/badge/Dependency--Check-000000?style=flat-square&logo=owasp&logoColor=white" alt="OWASP Dependency-Check"/>
         <img src="https://img.shields.io/badge/CycloneDX_SBOM-555?style=flat-square" alt="CycloneDX SBOM"/>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" valign="top">
+        <code>├─ 🎬 </code><a href="https://github.com/santyxswc/streaming-Sntx"><code>streaming-Sntx/</code></a> · <a href="https://streaming-sntx.vercel.app">ver en vivo ↗</a><br/><br/>
+        Catálogo de <b>más de 100.000 películas y series</b> para descubrir títulos por sus tráilers oficiales,
+        con <b>búsqueda en lenguaje natural asistida por IA</b>, listas personales y chat por título.
+        Tiene app web y cliente de escritorio que consumen la misma API.<br/><br/>
+        <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+        <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+        <img src="https://img.shields.io/badge/Tailwind_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind"/>
+        <img src="https://img.shields.io/badge/PostgreSQL_(Neon)-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+        <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase"/>
+        <img src="https://img.shields.io/badge/Tauri_2-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri"/>
+        <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest"/>
       </td>
     </tr>
     <tr>
@@ -141,9 +195,9 @@
   <tbody>
     <tr>
       <td width="50%" valign="top"><code>├─ ✦ lenguajes:</code><br/><br/>
-        <img src="https://skillicons.dev/icons?i=ts,go,kotlin,java,py&theme=dark" alt="TypeScript, Go, Kotlin, Java y Python"/><br/>
+        <img src="https://skillicons.dev/icons?i=ts,go,rust,kotlin,java,py&theme=dark" alt="TypeScript, Go, Rust, Kotlin, Java y Python"/><br/>
         <img src="https://skillicons.dev/icons?i=js,cs,cpp,c,bash&theme=dark" alt="JavaScript, C#, C++, C y Bash"/><br/>
-        <sub><code>TypeScript · Go · Kotlin · Java · Python · JavaScript · C# · C++ · C · Bash</code></sub>
+        <sub><code>TypeScript · Go · Rust · Kotlin · Java · Python · JavaScript · C# · C++ · C · Bash</code></sub>
       </td>
       <td width="50%" valign="top"><code>├─ ◧ frontend_escritorio:</code><br/><br/>
         <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,vite&theme=dark" alt="Next.js, React, Tailwind y Vite"/><br/>
@@ -164,11 +218,11 @@
     <tr>
       <td valign="top"><code>├─ ☁ devsecops:</code><br/><br/>
         <img src="https://skillicons.dev/icons?i=docker,terraform,githubactions,vercel,git&theme=dark" alt="Docker, Terraform, GitHub Actions, Vercel y Git"/><br/>
-        <sub><code>Docker · Terraform · GitHub Actions · Semgrep · Trivy · OWASP ZAP · gitleaks</code></sub>
+        <sub><code>Docker · Terraform · GitHub Actions · Semgrep · Trivy · OWASP ZAP · gitleaks · SARIF · SBOM · procedencia firmada</code></sub>
       </td>
       <td valign="top"><code>╰─ ⌁ ofensiva_sistemas:</code><br/><br/>
         <img src="https://skillicons.dev/icons?i=linux,arch,kali&theme=dark" alt="Linux, Arch Linux y Kali Linux"/><br/>
-        <sub><code>Burp Suite · Nmap · Wireshark · Kali · Arch · bug bounty</code></sub>
+        <sub><code>Burp Suite · Nmap · Wireshark · Kali · Arch · bug bounty · eBPF · fuzzing · emulación x86-64</code></sub>
       </td>
     </tr>
   </tbody>

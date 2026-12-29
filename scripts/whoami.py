@@ -10,6 +10,7 @@ from __future__ import annotations
 from terminal import FUENTE, TEMAS, barras, guardar, panel, texto, ventana
 
 VENTAJAS = [
+    ("herramientas/", "SAST · eBPF · fuzzing · emulación x86-64"),
     ("devsecops/", "Semgrep · Trivy · ZAP · SBOM · CI/CD"),
     ("ofensiva/", "pentesting · bug bounty · Burp Suite"),
     ("desarrollo/", "React · Next.js · Go · Spring Boot · NestJS"),
@@ -32,6 +33,7 @@ SOBRE_MI = [
     ("escritorio", ".NET + Avalonia · Electron · Tauri"),
     ("web", "Next.js · React · NestJS · Spring Boot · Go"),
     ("linux", "Arch y Kali a diario, desde la terminal"),
+    ("herramientas", "SAST para PHP · sensor eBPF · fuzzer · emulador x86-64"),
     ("seguridad", "pipelines con SAST, SCA, DAST y SBOM · pentesting y bug bounty"),
     ("calidad", "que compile, tenga pruebas y corra en CI"),
 ]
@@ -39,7 +41,7 @@ SOBRE_MI = [
 
 def whoami(tema: str) -> str:
     t = TEMAS[tema]
-    p = ventana(t, 960, 400, "Santiago Caicedo — Desarrollador · DevSecOps · Pentesting · Bug bounty",
+    p = ventana(t, 960, 400, "Santiago Caicedo — Ciberseguridad · DevSecOps · Desarrollo",
                 "Tarjeta de terminal con mi contexto, mis principales áreas y los lenguajes que más uso.",
                 "santyxswc  ·  profile shell  ·  online")
     p += [
@@ -48,7 +50,7 @@ def whoami(tema: str) -> str:
         f'<text x="48" y="143" font-family="{FUENTE}" font-size="17">'
         f'<tspan fill="{t["texto"]}">santiago_caicedo</tspan>'
         f'<tspan fill="{t["tenue"]}"> — </tspan>'
-        f'<tspan fill="{t["rol"]}">DevSecOps · Pentesting · Bug bounty</tspan></text>',
+        f'<tspan fill="{t["rol"]}">Ciberseguridad · DevSecOps · Desarrollo</tspan></text>',
         f'<path d="M48 162H636" stroke="{t["linea"]}"/>',
         texto(48, 191, "context:", t["tenue"], 16),
         texto(150, 191, "Colombia", t["clave"], 16),
@@ -61,7 +63,7 @@ def whoami(tema: str) -> str:
         texto(48, 260, "❯ ls ventajas/", t["prompt"], 20, 'font-weight="700"'),
     ]
     for i, (carpeta, detalle) in enumerate(VENTAJAS):
-        y = 292 + i * 27
+        y = 292 + i * 22
         p.append(texto(48, y, carpeta, t["carpeta"], 15))
         p.append(texto(212, y, detalle, t["texto"], 15))
 
